@@ -2,7 +2,7 @@
 
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=40&letterSpacing=30%25&pause=100&color=D8C7F0&center=true&vCenter=true&width=435&lines=Biggest+Lyla+kinnie" alt="Typing SVG" /></a>
-ㅤㅤㅤㅤㅤㅤ ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/3b543778c96af524203d31d3c45abc31c904932d/Untitled92_20261126210034.png)
+ㅤㅤㅤㅤㅤㅤ ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/f1d1adc10a919389e82a2914e0a9858cc0776b6a/Untitled98_20261129121603.png)
 
 <div align="center">
   <details>I'm 20 years old "omg eww you're 20? go to 18+ server then!" -yea sorry can't I'm banned there.. I'm pansexual and genderfluid (she/he/they), I kin Lyla (every ver), I'm in fictional marriega with Miguel O'hara (obv it's a dumb joke but I'm fr when it comes up to that man), I think Erling Braut Haaland is butch lesbian</detail> <summary><strong> 🕸️ABT ME </strong></summary>
