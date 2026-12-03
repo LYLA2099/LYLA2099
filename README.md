@@ -1,7 +1,7 @@
 ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/0263ff64e58e967bc67ec9e79274e2c35b138500/Tumblr_l_379526814539002.jpg)
 
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=40&letterSpacing=30%25&pause=100&color=D8C7F0&center=true&vCenter=true&width=435&lines=Biggest+Lyla+kinnie" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=40&letterSpacing=30%25&pause=100&color=006018&center=true&vCenter=true&width=435&lines=Biggest+Lyla+kinnie" alt="Typing SVG" /></a>
 ㅤㅤㅤㅤㅤㅤ ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/f1d1adc10a919389e82a2914e0a9858cc0776b6a/Untitled98_20261129121603.png)
 
 <div align="center">
