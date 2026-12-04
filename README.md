@@ -5,12 +5,12 @@
 ㅤㅤㅤㅤㅤㅤ ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/ca3f23850d76d0a69e3a6ed53f612130fe80b5fe/Untitled105_20261203224623.png)
 
 <div align="center">
-  <details>I'm 20 years old "omg eww you're 20? go to 18+ server then!" -yea sorry can't I'm banned there.. I'm pansexual and genderfluid (she/he/they), I kin Lyla (every ver), I'm in fictional marriega with Miguel O'hara (obv it's a dumb joke but I'm fr when it comes up to that man), I think Erling Braut Haaland is butch lesbian</detail> <summary><strong> 🦠ABT ME </strong></summary>
+  <details>I'm 20 years old "omg eww you're 20? go to 18+ server then!" -yea sorry can't 🫩 I'm banned from there.. I'm pansexual and genderfluid (she/he/they), I kin Lyla (every ver), I'm in fictional marriega with Miguel O'hara (obv it's a dumb joke but I'm fr when it comes up to that man), I think Erling Braut Haaland is butch lesbian, I think Miguelcest is hot and I like Trans Miguel AU sm sm!! yehaw, I love Cowboy Miguel au (my man) and chubby Miguel fanarts? ARE PRACTICALLY MY FAVORITE ILY IF YOU MAKE MIGUEL AS CHUBBY!! there's so much to yap(´･ω･`)</detail> <summary><strong> 🦠ABT ME </strong></summary>
 </details>
 </div>
 
 <div align="center">
-  <details>DNI: Racists, homo/transphobes, tiktok Christians, whitewashers, -18(unless I already know you), pedos, pro/darkshippers, dandy's world fans, HH/HB fans, Miguel O'hara haters, Gwen Stacy haters. TI: spiderdads, doubles</detail> <summary><strong> ⑅DNI/THIN ICE⑅ </strong></summary>
+  <details>DNI: racists, homo/transphobes, tiktok christans, overly sensitive ppl, if you're my friend and you befriend with someone who has caused me any type of harm (very bitchy move I say), if you have a problem with my friends, sexists. TI: 16+ (only counts on people I knew b4 and ppl who share the same fandom as me), dandy's world fans (which counts on my friends only), Miguel O'hara haters (you need to have a good reason.)</detail> <summary><strong> ⑅DNI/THIN ICE⑅ </strong></summary>
 </details>
 </div>
 
