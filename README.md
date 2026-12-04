@@ -5,7 +5,7 @@
 ㅤㅤㅤㅤㅤㅤ ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/ca3f23850d76d0a69e3a6ed53f612130fe80b5fe/Untitled105_20261203224623.png)
 
 <div align="center">
-  <details>I'm 20 years old "omg eww you're 20? go to 18+ server then!" -yea sorry can't 🫩 I'm banned from there.. I'm pansexual and genderfluid (she/he/they), I kin Lyla (every ver), I'm in fictional marriega with Miguel O'hara (obv it's a dumb joke but I'm fr when it comes up to that man), I think Erling Braut Haaland is butch lesbian, I think Miguelcest is hot and I like Trans Miguel AU sm sm!! yehaw, I love Cowboy Miguel au (my man) and chubby Miguel fanarts? ARE PRACTICALLY MY FAVORITE ILY IF YOU MAKE MIGUEL AS CHUBBY!! there's so much to yap(´･ω･`)</detail> <summary><strong> 🦠ABT ME </strong></summary>
+  <details>I'm 20 years old "omg eww you're 20? go to 18+ server then!" -yea sorry can't 🫩 I'm banned from there.. I'm pansexual and genderfluid (she/he/they), I kin Lyla (every ver), I'm in fictional marriega with Miguel O'hara (obv it's a dumb joke but I'm fr when it comes up to that man), I think Erling Braut Haaland is butch lesbian, I think Miguelcest is hot and I like Trans Miguel AU sm sm!! yehaw, I love Cowboy Miguel au (my man) I do art and animations FREE FANARTS TOO (only 4 friends)!! there's so much to yap(´･ω･`)</detail> <summary><strong> 🦠ABT ME </strong></summary>
 </details>
 </div>
 
