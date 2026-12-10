@@ -7,3 +7,5 @@
   <details>I'm from eastern europe and english is not my first language like ok?ok. I'm 20 years old "omg eww you're 20? go to 18+ server then!" -yea sorry can't 🫩 I'm banned from there.. I'm pansexual and genderfluid (she/he/they), I kin Lyla (every ver), I'm in fictional marriega with Miguel O'hara (obv it's a dumb joke but I'm fr when it comes up to that man), I think Erling Braut Haaland is butch lesbian, I think Miguelcest is hot and I like Trans Miguel AU sm sm!! yehaw, I love Cowboy Miguel au (my man) I do art and animations FREE FANARTS TOO (only 4 friends)!! there's so much to yap(´･ω･`)</detail> <summary><strong> 🪅ABT ME </strong></summary>
 </details>
 </div>
+
+![Alt image](https://github.com/LYLA2099/LYLA2099/blob/eb84c2ffe1df85e80d3e433a5e467efc45d235cd/Untitled112_20261210171552.png)
