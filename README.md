@@ -4,7 +4,6 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=40&letterSpacing=30%25&pause=100&color=0C9700&center=true&vCenter=true&width=435&lines=Biggest+Lyla+kinnie" alt="Typing SVG" /></a>
 ㅤ
-![Alt image](https://github.com/LYLA2099/LYLA2099/blob/f56fc78f53fc1584bbd08b336bdd7eb9b28956da/Tumblr_l_1425618284960663.gif)
 ㅤㅤㅤㅤㅤ ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/dd9377409aedd935fb1b13e1a0780626d6a4ea7c/IMG_20261213_010550.png)
 
 <div align="center">
