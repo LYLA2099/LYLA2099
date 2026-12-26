@@ -1,5 +1,5 @@
 ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/9511ad45b51af631c51bb16a07545aaa8b1fa6f1/Tumblr_l_2292556302732425.jpg)
-[ALTERSPRING sign](https://alterspring.org/@mel2099ohara) [STRAWsendgimmicks](https://melody2099.straw.page)
+[ALTERSPRING sign](https://alterspring.org/@mel2099ohara) [personalSTRAW](https://melody2099.straw.page)
 ![Alt image](https://github.com/LYLA2099/LYLA2099/blob/b93b4cc62c842cd7be939e4d2734b8d9f9bf75cf/IMG_20261225_010853.png)
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&letterSpacing=30%25&pause=100&color=E3CDBF&center=true&vCenter=true&width=435&lines=Miguel+yume+Lyla+kinnie" alt="Typing SVG" /></a>
 ㅤ
